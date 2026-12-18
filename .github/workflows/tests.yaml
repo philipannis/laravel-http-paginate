@@ -39,6 +39,9 @@ jobs:
           - php: '8.5'
             laravel: '13'
             testbench: '11'
+          - php: '8.6'
+            laravel: '13'
+            testbench: '11'
 
     steps:
       # Fetch the proposed package before installing its test tools.

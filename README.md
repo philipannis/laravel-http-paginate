@@ -1,6 +1,6 @@
 # Laravel HTTP Paginate
 
-![PHP](https://img.shields.io/badge/PHP-8.2%E2%80%938.5-777BB4?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-8.2%E2%80%938.6-777BB4?style=flat-square)
 ![Laravel](https://img.shields.io/badge/Laravel-12%E2%80%9313-FF2D20?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-334155?style=flat-square)](LICENSE)
 
@@ -21,7 +21,10 @@ Requests run as you iterate through the collection. Items arrive in their origin
 
 ## Installation
 
-Requires PHP 8.2+ with Laravel 12, or PHP 8.3+ with Laravel 13.
+| Laravel version | Supported PHP versions |
+| --- | --- |
+| 12 | 8.2–8.5 |
+| 13 | 8.3–8.6 |
 
 ```bash
 composer require philipannis/laravel-http-paginate
